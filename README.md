@@ -1,4 +1,4 @@
-# Masters Thesis - Facial Feature Tracking with Event Cameras
+# Facial Feature Tracking with Event Cameras
 
 <video src="screenshots/output.mp4" controls width="600"></video>
 
