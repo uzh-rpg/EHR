@@ -19,6 +19,9 @@
   <a href="https://www.youtube.com/watch?v=_KoY53eMT4A">
     <img src="https://img.shields.io/badge/Video-YouTube-red.svg"/>
   </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-GPLv3-blue.svg"/>
+  </a>
 </p>
 <p align="center">
   <a href="https://www.youtube.com/watch?v=_KoY53eMT4A">
