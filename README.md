@@ -25,7 +25,7 @@
 </p>
 <p align="center">
   <a href="https://www.youtube.com/watch?v=_KoY53eMT4A">
-    <img src="assets/thumbnail_yt.png" alt="High-Speed Human Reconstruction with Events and Frames" width="800"/>
+    <img src="assets/thumbnail_yt_play.png" alt="High-Speed Human Reconstruction with Events and Frames" width="800"/>
   </a>
 </p>
 
