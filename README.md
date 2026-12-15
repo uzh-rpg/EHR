@@ -165,3 +165,19 @@ python run_eft_spline_tracker.py \
 
 - Render event overlays on reconstructed meshes: `viz_events_on_mesh.py`, `create_event_on_face_viz.py`, `create_event_stream_viz.py`.
 - Run quantitative comparisons and benchmarks: see `quantitative/evaluate.py`, `quantitative/compare.py`, and `quantitative/benchmark_2d_landmarks.py`.
+
+## Citation
+
+If you use this code in your research, please cite:
+
+```bibtex
+@misc{wallace2026ehr,
+      title={High-Speed Human Reconstruction with Events and Frames},
+      author={Samuel Francis Wallace and Roberto Pellerito and Davide Scaramuzza},
+      year={2026},
+      eprint={2612.20969},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.20969},
+}
+```
